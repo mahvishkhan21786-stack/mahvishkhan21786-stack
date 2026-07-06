@@ -29,7 +29,8 @@
 - Improve coding skills
 - Build useful projects
 
-## 📫 Connect With Me
-- GitHub: **mahvishkhan21786-stack**
+## 📫 Connect with Me
+- **LinkedIn:** https://www.linkedin.com/Mahvish khan
+- **GitHub:** https://github.com/mahvishkhan21786-stack
 
 ⭐ Thanks for visiting my profile!
