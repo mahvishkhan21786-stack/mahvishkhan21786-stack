@@ -1,16 +1,35 @@
-## Hi there 👋
+# 👋 Hi, I'm Mahvish Khan
 
-<!--
-**mahvishkhan21786-stack/mahvishkhan21786-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 About Me
+- 🎓 Student
+- 💻 Learning Programming and Technology
+- 🌱 Currently Learning:
+  - SQL
+  - Python
+  - Git & GitHub
+  - DBMS
+- 🎯 Goal: To become a Software Developer.
 
-Here are some ideas to get you started:
+## 🛠️ Skills
+- C/C++
+- Python
+- SQL
+- Git
+- GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Interests
+- Programming
+- Data Science
+- Artificial Intelligence
+- Web Development
+
+## 📈 My GitHub Goals
+- Upload college projects
+- Learn new technologies
+- Improve coding skills
+- Build useful projects
+
+## 📫 Connect With Me
+- GitHub: **mahvishkhan21786-stack**
+
+⭐ Thanks for visiting my profile!
