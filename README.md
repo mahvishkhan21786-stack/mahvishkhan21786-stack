@@ -30,7 +30,7 @@
 - Build useful projects
 
 ## 📫 Connect with Me
-- **LinkedIn:** https://www.linkedin.com/Mahvish khan
+- **LinkedIn:** https://www.linkedin.com/Mahvishkhan
 - **GitHub:** https://github.com/mahvishkhan21786-stack
 
 ⭐ Thanks for visiting my profile!
